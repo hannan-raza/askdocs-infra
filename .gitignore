@@ -1,0 +1,14 @@
+# Local state — contains resource details and secrets in plaintext
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+
+# Downloaded provider plugins (hundreds of MB)
+.terraform/
+
+# Variable files often hold secrets
+*.tfvars
+*.tfvars.json
+
+crash.log
+crash.*.log
